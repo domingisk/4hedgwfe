@@ -1,0 +1,118 @@
+[
+  {
+    "id": "roles_col",
+    "name": "roles",
+    "type": "base",
+    "fields": [
+      {"id":"f1","name":"name","type":"text","required":true},
+      {"id":"f2","name":"pages","type":"json","required":false}
+    ]
+  },
+  {
+    "id": "users",
+    "name": "users",
+    "type": "auth",
+    "fields": [
+      {"id":"u1","name":"username","type":"text","required":true},
+      {"id":"u2","name":"name","type":"text","required":true},
+      {"id":"u3","name":"roleId","type":"text","required":false}
+    ],
+    "options": {
+      "allowUsernameAuth": true,
+      "allowEmailAuth": true,
+      "requireEmail": false
+    }
+  },
+  {
+    "id": "raw_col","name":"raw","type":"base",
+    "fields":[
+      {"id":"r1","name":"name","type":"text","required":true},
+      {"id":"r2","name":"qty","type":"number"},
+      {"id":"r3","name":"unit","type":"text"},
+      {"id":"r4","name":"type","type":"text"},
+      {"id":"r5","name":"min","type":"number"},
+      {"id":"r6","name":"desc","type":"text"},
+      {"id":"r7","name":"createdBy","type":"text"}
+    ]
+  },
+  {
+    "id":"pkg_col","name":"pkg","type":"base",
+    "fields":[
+      {"id":"p1","name":"name","type":"text","required":true},
+      {"id":"p2","name":"qty","type":"number"},
+      {"id":"p3","name":"unit","type":"text"},
+      {"id":"p4","name":"type","type":"text"},
+      {"id":"p5","name":"min","type":"number"},
+      {"id":"p6","name":"desc","type":"text"},
+      {"id":"p7","name":"createdBy","type":"text"}
+    ]
+  },
+  {
+    "id":"products_col","name":"products","type":"base",
+    "fields":[
+      {"id":"pr1","name":"name","type":"text","required":true},
+      {"id":"pr2","name":"category","type":"text"},
+      {"id":"pr3","name":"price","type":"number"},
+      {"id":"pr4","name":"weight","type":"number"},
+      {"id":"pr5","name":"shelfDays","type":"number"},
+      {"id":"pr6","name":"points","type":"text"},
+      {"id":"pr7","name":"ingredients","type":"text"},
+      {"id":"pr8","name":"desc","type":"text"},
+      {"id":"pr9","name":"createdBy","type":"text"}
+    ]
+  },
+  {
+    "id":"plan_col","name":"plan","type":"base",
+    "fields":[
+      {"id":"pl1","name":"date","type":"text"},
+      {"id":"pl2","name":"productId","type":"text"},
+      {"id":"pl3","name":"plan","type":"number"},
+      {"id":"pl4","name":"note","type":"text"},
+      {"id":"pl5","name":"createdBy","type":"text"}
+    ]
+  },
+  {
+    "id":"production_col","name":"production","type":"base",
+    "fields":[
+      {"id":"pf1","name":"planId","type":"text"},
+      {"id":"pf2","name":"productId","type":"text"},
+      {"id":"pf3","name":"date","type":"text"},
+      {"id":"pf4","name":"qty","type":"number"},
+      {"id":"pf5","name":"note","type":"text"},
+      {"id":"pf6","name":"createdBy","type":"text"}
+    ]
+  },
+  {
+    "id":"events_col","name":"events","type":"base",
+    "fields":[
+      {"id":"ev1","name":"date","type":"text"},
+      {"id":"ev2","name":"op","type":"text"},
+      {"id":"ev3","name":"category","type":"text"},
+      {"id":"ev4","name":"itemId","type":"text"},
+      {"id":"ev5","name":"itemName","type":"text"},
+      {"id":"ev6","name":"qty","type":"number"},
+      {"id":"ev7","name":"unit","type":"text"},
+      {"id":"ev8","name":"note","type":"text"},
+      {"id":"ev9","name":"files","type":"json"},
+      {"id":"ev10","name":"createdBy","type":"text"}
+    ]
+  },
+  {
+    "id":"requests_col","name":"requests","type":"base",
+    "fields":[
+      {"id":"rq1","name":"fromPoint","type":"text"},
+      {"id":"rq2","name":"date","type":"text"},
+      {"id":"rq3","name":"note","type":"text"},
+      {"id":"rq4","name":"items","type":"json"},
+      {"id":"rq5","name":"status","type":"text"},
+      {"id":"rq6","name":"createdBy","type":"text"}
+    ]
+  },
+  {
+    "id":"uploads_col","name":"uploads","type":"base",
+    "fields":[
+      {"id":"up1","name":"file","type":"file","required":true},
+      {"id":"up2","name":"original","type":"text"}
+    ]
+  }
+]
