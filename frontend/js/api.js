@@ -7,7 +7,7 @@
  * Локально: http://127.0.0.1:8090
  * Railway:  https://ВАШ_ПРОЕКТ.railway.app
  */
-const PB_URL = window.PB_URL || 'https://ВАШ_ПРОЕКТ.up.railway.app';
+const PB_URL = window.PB_URL || '4hedgwfe-production.up.railway.app';
 
 // ── PocketBase client ─────────────────────────────────────────────────────────
 const pb = new PocketBase(PB_URL);
